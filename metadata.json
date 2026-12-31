@@ -1,0 +1,6 @@
+{
+  "name": "CopyLedger",
+  "description": "Structured prompt engineering studio for generating conversion-focused local business website copy, live previews, and GitHub-ready deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
